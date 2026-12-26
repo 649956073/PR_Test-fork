@@ -17,3 +17,75 @@ runs:
   steps:
     - run: echo "Action executed"
       shell: bash
+  using: 'composite'
+  steps:
+    - run: echo "Action executed"
+      shell: bash
+  using: 'composite'
+  steps:
+    - run: echo "Action executed"
+      shell: bash
+  using: 'composite'
+  steps:
+    - run: echo "Action executed"
+      shell: bash
+  using: 'composite'
+  steps:
+    - run: echo "Action executed"
+      shell: bash
+  using: 'composite'
+  steps:
+    - run: echo "Action executed"
+      shell: bash
+  using: 'composite'
+  steps:
+    - run: echo "Action executed"
+      shell: bash
+  using: 'composite'
+  steps:
+    - run: echo "Action executed"
+      shell: bash
+  using: 'composite'
+  steps:
+    - run: echo "Action executed"
+      shell: bash
+  using: 'composite'
+  steps:
+    - run: echo "Action executed"
+      shell: bash
+  using: 'composite'
+  steps:
+    - run: echo "Action executed"
+      shell: bash
+  using: 'composite'
+  steps:
+    - run: echo "Action executed"
+      shell: bash
+  using: 'composite'
+  steps:
+    - run: echo "Action executed"
+      shell: bash
+  using: 'composite'
+  steps:
+    - run: echo "Action executed"
+      shell: bash
+  using: 'composite'
+  steps:
+    - run: echo "Action executed"
+      shell: bash
+  using: 'composite'
+  steps:
+    - run: echo "Action executed"
+      shell: bash
+  using: 'composite'
+  steps:
+    - run: echo "Action executed"
+      shell: bash
+  using: 'composite'
+  steps:
+    - run: echo "Action executed"
+      shell: bash
+  using: 'composite'
+  steps:
+    - run: echo "Action executed"
+      shell: bash
